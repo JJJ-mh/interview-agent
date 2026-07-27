@@ -1,0 +1,35 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Data (generated at runtime)
+data/interview_agent.db
+data/chroma_db/
+
+# Claude Code (local only)
+.claude/settings*.json
+.claude/projects/
+.claude/sessions/
+.claude/telemetry/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright browsers (too large)
+playwright_browsers/
+pw_browsers/
+
+# Temp
+*.log
